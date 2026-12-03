@@ -19,7 +19,7 @@ You can also open the folder in IntelliJ IDEA and run `main` in `src/Main.kt`.
 
 I tend to pile up school work until it becomes too much to handle, so I wanted a tool that shows me what is due and how much time I have spent on it. Writing it let me practise variables, expressions, conditionals, loops, functions and classes in Kotlin, as well as collections, data classes and the `when` keyword.
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/ZoiSSujXXyk)
 
 # Development Environment
 
